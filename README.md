@@ -10,16 +10,13 @@ Ce TP propose de mettre en pratique :
 - L'intégration des ressources (images, médias) dans React
 - L'application de styles CSS
 
-## Liens utiles
 
-- [Documentation React](https://reactjs.org/)
-- [Documentation React Router](https://reactrouter.com/)
-- [Documentation Create React App](https://create-react-app.dev/)
+## lancer l'application
 
-## Comment lancer l'application
+L'application sera accessible sur [http://localhost:3000](http://localhost:3002/) .
 
-```bash
-npm start
-```
+## Résultat
 
-L'application sera accessible sur [http://localhost:3000](http://localhost:3000) (ou un autre port si 3000 est occupé).
+<img width="783" height="635" alt="Capture d’écran 2025-11-12 à 16 08 51" src="https://github.com/user-attachments/assets/3d5bd36b-8f83-454e-9488-c9c25f773b02" />
+
+<img width="783" height="635" alt="Capture d’écran 2025-11-12 à 16 09 45" src="https://github.com/user-attachments/assets/eace87f2-f66f-4be9-b10c-7ed5fea002e6" />
