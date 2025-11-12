@@ -11,9 +11,6 @@ Ce TP propose de mettre en pratique :
 - L'application de styles CSS
 
 
-## lancer l'application
-
-L'application sera accessible sur [http://localhost:3000](http://localhost:3002/) .
 
 ## Résultat
 
